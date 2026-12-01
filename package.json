@@ -1,0 +1,12 @@
+{
+  "name": "bounded-job-queue",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test test.cjs",
+    "start": "node app.cjs"
+  }
+}
